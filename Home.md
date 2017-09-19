@@ -7,7 +7,9 @@ Description:
 
 Original SDK:
 This is a modified version of Anki's Drive SDK which can be found at:
+
 https://github.com/anki/drive-sdk
+
 
 Installing on Raspberry PI:
 - This SDK is to be built and compiled on a Raspberry Pi (instead of a PC running Ubuntu) fitted with an Ultrasonic Sensor.
@@ -15,6 +17,7 @@ Installing on Raspberry PI:
 - The process is identical to building the Anki-Drive-SDK: 
 
 https://github.com/anki/drive-sdk/wiki/Getting-Started-on-Ubuntu
+
 
 Raspberry Pi and Python:
 - The Ultrasonic sensor is connected to the GPIO pins on the Raspberry Pi.
