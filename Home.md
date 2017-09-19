@@ -1,7 +1,7 @@
 Welcome to the Anki_Overdrive_Platooning wiki!
 
 Description:
-- Utilized Anki's Overdrive cars to implement Control methods.
+- Utilized Anki's Overdrive cars to implement Control theory techniques.
 - Modified the SDK in order to bypass the command prompt. 
 - The SDK will speed values continuously from a text file instead of typing it in the terminal.
 
